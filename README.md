@@ -24,6 +24,9 @@
 **[Natural Language Image Search](https://github.com/GrishaTS/natural-language-image-search)**: офлайн-галерея с поиском фотографий по описанию на русском. Дообучил ruCLIP на датасете с подписями от Qwen 2.5, веса на [Hugging Face](https://huggingface.co/bezGriga/ruclip-finetuned-clip993).
 `PyTorch` `ruCLIP` `FastAPI` `Qdrant` `MinIO` `Docker`
 
+**[Credit Card Fraud, Kaggle Playground S6E11](https://github.com/GrishaTS/playground-series-s6e11)**: поиск мошеннических транзакций на синтетических данных, метрика ROC AUC. Основной прирост дали признаки по цифрам значений, а не выбор модели: итоговый стек из четырёх моделей. Место 1394 из 3783 на private leaderboard, до top-10 не хватило 0,0022 AUC.
+`LightGBM` `scikit-learn` `Optuna` `PyTorch`
+
 ## Стек
 
 - **ML:** Python, SQL, scikit-learn, CatBoost, LightGBM, pandas, NumPy, A/B-тесты
@@ -34,4 +37,4 @@
 
 ## Контакты
 
-[Telegram](https://t.me/bezGriga) · [bezgrisa@gmail.com](mailto:bezgrisa@gmail.com) · [Hugging Face](https://huggingface.co/bezGriga) · [Резюме (PDF)](https://github.com/GrishaTS/GrishaTS/blob/main/Bezrukov_Grigory_Data_Scientist.pdf)
+[Telegram](https://t.me/bezGriga) · [bezgrisa@gmail.com](mailto:bezgrisa@gmail.com) · [Hugging Face](https://huggingface.co/bezGriga) · [Kaggle](https://www.kaggle.com/bezgriga) · [Резюме (PDF)](https://github.com/GrishaTS/GrishaTS/blob/main/Bezrukov_Grigory_Data_Scientist.pdf)
