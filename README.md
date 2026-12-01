@@ -26,7 +26,7 @@
 
 ## Kaggle
 
-[Playground S6E11](https://github.com/GrishaTS/playground-series-s6e11): детекция мошенничества, ROC AUC. Стек из четырёх моделей, место 1394 из 3783 на private leaderboard.
+[Playground S6E11](https://github.com/GrishaTS/playground-series-s6e11): детекция мошенничества, ROC AUC.
 
 ## Стек
 
