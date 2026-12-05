@@ -18,7 +18,7 @@
 
 ## Проекты
 
-**[Natural Language Video Search](https://github.com/GrishaTS/natural-language-video-search)**: диалоговый поиск по архиву системы видеонаблюдения, публичная версия курсового проекта. LangGraph-агент разбирает запрос, уточняет у пользователя неоднозначные имена и адреса и собирает фильтр событий. В исследовательской части сравнил модели поиска видеомоментов по тексту на QVHighlights.
+**[Natural Language Video Search](https://github.com/GrishaTS/natural-language-video-search-public)**: диалоговый поиск по архиву системы видеонаблюдения, публичная версия курсового проекта. LangGraph-агент разбирает запрос, уточняет у пользователя неоднозначные имена и адреса и собирает фильтр событий. В исследовательской части сравнил модели поиска видеомоментов по тексту на QVHighlights.
 `LangGraph` `FastAPI` `Qdrant` `vLLM` `PostgreSQL` `Vue 3` `Docker`
 
 **[Natural Language Image Search](https://github.com/GrishaTS/natural-language-image-search)**: офлайн-галерея с поиском фотографий по описанию на русском. Дообучил ruCLIP на датасете с подписями от Qwen 2.5, веса на [Hugging Face](https://huggingface.co/bezGriga/ruclip-finetuned-clip993).
